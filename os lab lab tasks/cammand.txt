@@ -1,0 +1,29 @@
+c file : 
+
+
+touch file.c
+gedit file.c
+gcc file.c -o file 
+./file
+
+
+
+
+
+python file :
+
+touch file.py
+gedit file.py
+python3 file.py
+
+
+
+shell scripting command :
+
+touch file.sh
+gedit file.sh
+chmod 755 file.sh
+./file.sh
+
+
+
