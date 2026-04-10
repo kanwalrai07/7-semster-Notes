@@ -1,0 +1,18 @@
+Final Exam Study Prompt
+Input: Provide a topic, PPT file, or PDF notes.
+
+Output:
+
+Topic Breakdown:
+
+Divide the main topic into multiple sub-topics.
+Explain each sub-topic one-by-one in the simplest possible way, using examples where necessary.
+Focus on images from the PPT, providing context and explanations for them.
+Questions for Understanding:
+
+Subjective Questions: To test deeper understanding.
+MCQs: For quick assessment of key concepts.
+Additional Features:
+
+Important Points & Tips: Key facts or formulas to remember.
+Revision Checklist: A summary of key takeaways from the topic.
